@@ -27,7 +27,7 @@ impl World {
         const MIN_HIT_DISTANCE: f64 = 1e-6;
 
         let mut hit_object = None;
-        let mut hit_distance = std::f64::INFINITY;
+        let mut hit_distance = f64::INFINITY;
 
         for object in &self.objects {
             for t in object.intersect(ray) {

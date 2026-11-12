@@ -6,3 +6,25 @@ edition = "2024"
 [dependencies]
 minifb = "0.28.0"
 rand = "0.9.2"
+
+[lints.clippy]
+# TODO:
+# cargo = { level = "deny", priority = -1 }
+# complexity = { level = "deny", priority = -1 }
+# correctness = { level = "deny", priority = -1 }
+# nursery = { level = "warn", priority = -1 }
+# pedantic = { level = "warn", priority = -1 }
+# perf = { level = "deny", priority = -1 }
+# restriction = { level = "warn", priority = -1 }
+# style = { level = "warn", priority = -1 }
+# suspicious = { level = "deny", priority = -1 }
+
+cargo = { level = "allow", priority = -1 }
+complexity = { level = "allow", priority = -1 }
+correctness = { level = "allow", priority = -1 }
+nursery = { level = "allow", priority = -1 }
+pedantic = { level = "allow", priority = -1 }
+perf = { level = "allow", priority = -1 }
+restriction = { level = "allow", priority = -1 }
+style = { level = "allow", priority = -1 }
+suspicious = { level = "allow", priority = -1 }

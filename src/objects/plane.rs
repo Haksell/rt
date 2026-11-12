@@ -75,6 +75,7 @@ mod tests {
     use {
         super::*,
         crate::{point, vector},
+        std::f64::consts::PI,
     };
 
     #[test]
@@ -109,6 +110,6 @@ mod tests {
     fn test_plane_local_normal_at() {
         let plane = Plane::default();
         assert_eq!(plane.local_normal_at(&Tuple::zero_point()), Tuple::up());
-        assert_eq!(plane.local_normal_at(&point![42., 0., -3.14]), Tuple::up())
+        assert_eq!(plane.local_normal_at(&point![42., 0., -PI]), Tuple::up())
     }
 }
